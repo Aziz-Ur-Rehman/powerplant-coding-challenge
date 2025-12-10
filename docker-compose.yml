@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  powerplant-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: powerplant-api
+    ports:
+      - "8888:8888"
+    restart: always
